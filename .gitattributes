@@ -1,0 +1,29 @@
+* text=auto
+*.c text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.cmake text eol=lf
+CMakeLists.txt text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.tif binary
+*.tiff binary
+*.jp2 binary
+*.j2k binary
+*.pdg binary
+*.pdz binary
+*.djvu binary
+*.uvz binary
+*.cbz binary
+*.cbr binary
+*.cb7 binary
+*.zip binary
+*.pdf binary
+*.ttf binary
+*.otf binary

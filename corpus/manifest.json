@@ -1,0 +1,2046 @@
+{
+  "schema_version": "1.0",
+  "description": "Quirewise conformance corpus manifest v1. Every entry is reproducible from the repository; generated fixtures are synthetic.",
+  "entries": [
+    {
+      "id": "txt-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e49c81e2d2f84e259d40e2fb8192f3bcd198b355184845d76d8f58807d0d78ee",
+      "size": 11,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "basic two paragraphs",
+      "path": "ci/txt/basic.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4c54de34aae115d76344fb4153759b13a3dfd55faea120eeb1bc1a6be842bd7d",
+      "size": 10,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "blank lines are not paragraphs",
+      "path": "ci/txt/blank-lines.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e332c942ada1c690182896409d1e38def25428e6c36e451b8bca82f3598a9c1a",
+      "size": 31,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "utf-8 multibyte paragraphs",
+      "path": "ci/txt/unicode.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-04",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a77ae1b291c585791133ff8c3871732f6418f229d49a02a3248f776f7b4f08c9",
+      "size": 16,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "crlf line endings are normalised",
+      "path": "ci/txt/crlf.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-05",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f9321f10913b126c5c0fb89f8f4d0f4ddb95167a3a21d6b572afdfadeb8ed090",
+      "size": 12,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "utf-8 bom is stripped",
+      "path": "ci/txt/bom.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-06",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "632e8c5799865ca40a2caa89bd3645b56daa3ae81a1d8013c2ee4a408a2464d6",
+      "size": 18,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "form feed becomes a page break block",
+      "path": "ci/txt/formfeed.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-07",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0,
+      "format": "txt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "empty input is a valid empty document",
+      "path": "ci/txt/empty.txt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "txt-08",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a9f9db96109ad7c86183c36df3830ba275793f6bc8f9646ad2446edaceff8bce",
+      "size": 23,
+      "format": "txt",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "invalid utf-8 is rejected without repair and recovered with R2",
+      "path": "damaged/txt/invalid-utf8.txt",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "html-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ed21744b4c69ea0518760b4ed292be149241a71644a44fb1f5b4b03732d720b0",
+      "size": 860,
+      "format": "html",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "完整 HTML：标题、段落、列表、表格、代码、引用、图、实体",
+      "path": "ci/html/basic.html",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "html-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "433b0ea6311e2e8b9a3844794266a2c8d4910295eaca0b3a95a98798f8fe5b90",
+      "size": 45,
+      "format": "html",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "未闭合标签的容错读取",
+      "path": "ci/html/unclosed.html",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "md-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "98f2d538b8d1f2a7373a9b98962b19ee9bcb317fccfe2ed9d8dc4f691740c7e4",
+      "size": 191,
+      "format": "md",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "完整 Markdown：标题、列表、代码、表格、引用、链接、图片",
+      "path": "ci/md/basic.md",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "md-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4845a6cb564cf06789a2749c5ab21d4ba1fab1790eb188efcfc52253af178a79",
+      "size": 67,
+      "format": "md",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "YAML front matter 映射到 metadata",
+      "path": "ci/md/front-matter.md",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "html-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "681af266c56ba77d26ecdf82c18bd9d32fa5ef725dc9859e3098eef94eec346d",
+      "size": 32,
+      "format": "html",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "截断的 HTML 标签，R2 打捞",
+      "path": "damaged/html/truncated.html",
+      "expect": {
+        "read_ok": true,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "md-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "83b10ce9eefff286e8609e573a71f0be00afa82c17ef36b497a9777fa2e6eada",
+      "size": 47,
+      "format": "md",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "未闭合代码围栏，R2 在 EOF 处闭合",
+      "path": "damaged/md/unclosed-fence.md",
+      "expect": {
+        "read_ok": true,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fc7f53eb724f86c63bef6e790fdcf523cccc2978baa12bc1eb1a5d6b28e616e5",
+      "size": 619,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "最小 PDF：经典 xref、Helvetica、(Hello PDF)",
+      "path": "ci/pdf/minimal.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "52d2718edc6df0ddf4125b56c40e5c12c43ed7b0c9de4a3cde2c0e91aa8d2748",
+      "size": 1079,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "两页 PDF：Flate 内容流、WinAnsi café、Info 元数据",
+      "path": "ci/pdf/compressed.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "242e0bdb4ed3dca43b5aedc60246920678c6682fe16b497181933e9fe046c4b9",
+      "size": 1116,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "Type0 Identity-H + ToUnicode CMap：Hi!",
+      "path": "ci/pdf/tounicode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-04",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "233e699fe4b0f476f5c14ed147a7e217bd68c8edf06c7eaf47c22776e685ec17",
+      "size": 652,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PDF 1.5 xref 流 + 对象流（Catalog/Pages/Page 在 ObjStm 内）",
+      "path": "ci/pdf/xrefstream.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-05",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "cf6934f7d2a956dff08ca950ec05b9d4691605390ffa5dea4fc6425a28852124",
+      "size": 679,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "双栏 PDF：布局引擎按栏优先顺序重排",
+      "path": "ci/pdf/two-columns.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "45f8eb5aefe3a95d36d3721c35f84a6d180babb137aa4c7f5b0d08603910cc6b",
+      "size": 617,
+      "format": "pdf",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "损坏的 startxref：R1 扫描重建 xref",
+      "path": "damaged/pdf/damaged-xref.pdf",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "docx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6ecd1286382fe30709a69c84d646d56977de05fe3b28136a4c660bbf23f66fdf",
+      "size": 3437,
+      "format": "docx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "DOCX：标题、样式 run、链接、嵌套列表、表格跨列、图片、分页、元数据",
+      "path": "ci/docx/basic.docx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "docx-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d5edca2b4a89e28532de477419098de276b7b0b986711548d9aa13b44af7b2ee",
+      "size": 1062,
+      "format": "docx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "DOCX：标题 + 两段正文",
+      "path": "ci/docx/simple.docx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "odt-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "5238fc3a4fc22cc2c54977fd6895af886033555f5564faa83bf64e774f14df08",
+      "size": 2385,
+      "format": "odt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODT：标题、行内样式、链接、嵌套列表、表格表头与跨列、图片、分页、元数据",
+      "path": "ci/odt/basic.odt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "odt-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e56c1291f34505c69aa8a1c0593c1aace249fc15890d325208d3a855543f050c",
+      "size": 794,
+      "format": "odt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODT：标题 + 两段正文",
+      "path": "ci/odt/simple.odt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pptx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bdd52137b018c6ebe7f7dbaa975e775343463b1e791d1c5f4d38bff7c00473db",
+      "size": 4340,
+      "format": "pptx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PPTX：两页、标题/正文/样式 run、项目符号、表格、图片、组合形状、元数据",
+      "path": "ci/pptx/basic.pptx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pptx-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "862f73aa1fdd085978f45c1908907386af2450ae888fe935f5dee8c624eb1078",
+      "size": 1951,
+      "format": "pptx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PPTX：单页标题 + 两段正文",
+      "path": "ci/pptx/simple.pptx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "xlsx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "aca60e841f15429f31b48dcafa4e7495eab800fef8b68d035f10a16ec564a27f",
+      "size": 3305,
+      "format": "xlsx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "XLSX：两个工作表、共享/内联字符串、数字、布尔、日期（内置+自定义）、公式、错误、合并单元格",
+      "path": "ci/xlsx/basic.xlsx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "xlsx-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c68c6fe5ce4eeabb42505e03bcd7a28d28c5c86a9372037ea993e41dd667322d",
+      "size": 1702,
+      "format": "xlsx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "XLSX：单表两行文本 + 数字",
+      "path": "ci/xlsx/simple.xlsx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "ods-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "977491748dc222c89704623f5d091f2ad661b1dbf75bbe440aacb689b21d1908",
+      "size": 1351,
+      "format": "ods",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODS：两个表、字符串/数字/布尔/日期、公式、跨列合并",
+      "path": "ci/ods/basic.ods",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "ods-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2e146644cb4c3ba73ccfa5354e3184951352f26af2ef186fe29a04ee73063d3c",
+      "size": 821,
+      "format": "ods",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODS：单表文本 + 数字",
+      "path": "ci/ods/simple.ods",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "odp-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "decaeec15e368edf8c7c25c1faff99c7e7f878319d7e668cdf8c75332fee6e78",
+      "size": 2127,
+      "format": "odp",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODP：两页、标题/正文文本框、行内样式、图片、页面尺寸与元数据",
+      "path": "ci/odp/basic.odp",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "odp-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "5cafbadb60279506ad444e0ddffa30e6f592a0cc49d2a4bdd8aaa9d8df472c5d",
+      "size": 917,
+      "format": "odp",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODP：单页标题 + 两段正文",
+      "path": "ci/odp/simple.odp",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "epub-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fd8eaec09541fce7b8f2f174f2467a0a24d1ebe24f947d5a903be1fb12469b65",
+      "size": 1833,
+      "format": "epub",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "EPUB：两章、标题/段落/行内样式/链接、嵌套列表、表格、代码块、图片与图注、引用块、元数据",
+      "path": "ci/epub/basic.epub",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "epub-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c9646d398e01f30f7c253c7b9976d6e51e3e062cbc76315ec53e276751d2c7e4",
+      "size": 1017,
+      "format": "epub",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "EPUB：单章标题 + 两段正文",
+      "path": "ci/epub/simple.epub",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "fb2-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "09c5ba085290d3a0af82b2a89fe2eab4587de2f3bb6bf81db42b5c2f56ca9c57",
+      "size": 1384,
+      "format": "fb2",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "FB2：标题/章节、行内样式与链接、诗歌、表格、图片引用、元数据",
+      "path": "ci/fb2/basic.fb2",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "fb2-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "eabdaf361070ff2a3ed5fa47ea7cfb66418ddfdcc10cf9fcc947f7191094e1d1",
+      "size": 413,
+      "format": "fb2",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "FB2：单节标题 + 两段正文",
+      "path": "ci/fb2/simple.fb2",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "mobi-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3462060607beed9c744ad0dd9be93d822110497cfb2cc6a1b16b32f816357650",
+      "size": 4544,
+      "format": "mobi",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "MOBI：PalmDOC 压缩、EXTH 元数据、标题/段落/列表/引用/代码/图片引用/行内样式",
+      "path": "ci/mobi/basic.mobi",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "mobi-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "0f825b0797e7cbebffd233c458ad0eebd266d5940b7ddb5006aa95d62472020f",
+      "size": 4544,
+      "format": "mobi",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "MOBI：无压缩文本、单标题 + 两段正文",
+      "path": "ci/mobi/simple.mobi",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "mobi-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "38974877d3403228b943897d038842bf72c0cd0efa886e9182ebbb6ea22375c5",
+      "size": 4544,
+      "format": "azw3",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "AZW3：MOBI v8 容器、PalmDOC 压缩、单标题 + 段落",
+      "path": "ci/mobi/azw3.azw3",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "fb2-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d6f5687934be4a0d9530d40f449eeaaac1ebe7de25be07a041e0fc390926e31a",
+      "size": 116,
+      "format": "fb2",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "FB2 根元素错误但 body 完整；R1 以 body 重建根元素",
+      "path": "damaged/fb2/broken.fb2",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "epub-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "abd0aa5660d2eb3b1320f34dc96f055d7f34514df4598bc7bb4bd3fdb628c9dd",
+      "size": 1117,
+      "format": "epub",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "EPUB 缺少 container.xml；R1 扫描 OPF",
+      "path": "damaged/epub/missing-container.epub",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "epub-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "28c4d75f787bc44bf63bcab5d4e153d8a22f6dd1b1022abd3bdb04cf28b47fba",
+      "size": 1397,
+      "format": "epub",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "EPUB 章节 XML 损坏；R2 从原始字节打捞文本",
+      "path": "damaged/epub/broken-chapter.epub",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "mobi-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "575d095b2388b2087c5ec75a55f4a868cad78675aa3742f60f391b6008806a59",
+      "size": 4544,
+      "format": "mobi",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "MOBI PalmDB 头被清零；R1 扫描 MOBI 头重建记录表",
+      "path": "damaged/mobi/header-damaged.mobi",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "mobi-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e3c7c52c62e71180f551d02109bc067fd5405afb14f8b8fcbeb26ba52ef51586",
+      "size": 4544,
+      "format": "mobi",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "MOBI 记录数被清零；R2 从原始字节打捞 HTML",
+      "path": "damaged/mobi/broken-table.mobi",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "mobi-damaged-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "662502afafbbcef1b25aaf9ad64cbc94a8eaa453c0b61a1912e979571dbeb5fc",
+      "size": 4544,
+      "format": "azw3",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "AZW3 PalmDB 头被清零；R1 扫描 MOBI 头重建记录表",
+      "path": "damaged/mobi/header-damaged.azw3",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "mobi-damaged-04",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "55cf14b0da2830b4a0c792188f89ecb6d7331b8260a9af1b6fc5a65abf78adcc",
+      "size": 1028,
+      "format": "mobi",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "非 MOBI 字节；R1 必须显式失败（负例）",
+      "path": "damaged/mobi/not-mobi.mobi",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": false,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "docx-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c80ceeb2fbc6dd784076bc1fd1d385165a24411820aa3c09c3525f9917b49853",
+      "size": 3451,
+      "format": "docx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "DOCX 主部件移到 word/backup/document.xml；R1 扫描重定位",
+      "path": "damaged/docx/relocated-document.docx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "docx-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d23a9202b5462f619ca1c797160c4a16ee738147f7d7c3bf9fd449bab0f42b37",
+      "size": 1724,
+      "format": "docx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "DOCX document.xml 损坏；R2 从剩余 XML 打捞文本",
+      "path": "damaged/docx/broken-xml.docx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "odt-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3479f2966359b5f9dab20f7432d3bc87f31fc7268b15749a7a5b6b0bd241afae",
+      "size": 2399,
+      "format": "odt",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODT content.xml 移到 backup/content.xml；R1 扫描重定位",
+      "path": "damaged/odt/relocated-content.odt",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "odt-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c089f3eda2ed784bd5a35191ee7082b877d17886d45b07d8a15bcd7f79765d7c",
+      "size": 1302,
+      "format": "odt",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODT content.xml 损坏；R2 打捞文本",
+      "path": "damaged/odt/broken-xml.odt",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "pptx-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "41d4f7bf3e6353d9443096590fee22ef7c5140c388041898d77dae1036a192de",
+      "size": 4354,
+      "format": "pptx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PPTX presentation.xml 重定位；R1 扫描重定位",
+      "path": "damaged/pptx/relocated-presentation.pptx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "pptx-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "36787229de0a87e1bb2d1470e1d0a1016ca44d484403a397801ec87a50b0391b",
+      "size": 2571,
+      "format": "pptx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PPTX slide XML 损坏；R2 打捞幻灯片文本",
+      "path": "damaged/pptx/broken-slide.pptx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "odp-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "33acca5abcf522dc228f3fde53e58f46abbf1417611e43878f61f1c4a5a1e533",
+      "size": 2141,
+      "format": "odp",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODP content.xml 重定位；R1 扫描重定位",
+      "path": "damaged/odp/relocated-content.odp",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "odp-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "78927d9996bc9e8ad1ea15e0a21ae4ff20aae05dd40bca244f9384d1fcb4d2cf",
+      "size": 1098,
+      "format": "odp",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODP content.xml 损坏；R2 打捞文本",
+      "path": "damaged/odp/broken-xml.odp",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "xlsx-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ee92642cf7840fbb1f3a49bb2fde1983679575e5d2797810031e358fb6a26a24",
+      "size": 3319,
+      "format": "xlsx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "XLSX workbook.xml 重定位；R1 扫描重定位",
+      "path": "damaged/xlsx/relocated-workbook.xlsx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "xlsx-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dc30c7e6514e86dfd550c5353b0bf2859e8ed73d70b43a1ae3087204f1d91073",
+      "size": 2318,
+      "format": "xlsx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "XLSX sheet XML 损坏；R2 打捞单元格文本",
+      "path": "damaged/xlsx/broken-sheet.xlsx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "ods-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e5725aab2e7c27874626fe144a075f558b872adc7dff1168f06f398e01fc75d8",
+      "size": 1365,
+      "format": "ods",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODS content.xml 重定位；R1 扫描重定位",
+      "path": "damaged/ods/relocated-content.ods",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "ods-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f8826560ad9df57adf6682f369dbae4beb9ce36ebaf43d9a3883dadbf23ba62c",
+      "size": 977,
+      "format": "ods",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "ODS content.xml 损坏；R2 打捞文本",
+      "path": "damaged/ods/broken-xml.ods",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "txt-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "75ca32ae6c97eb6f3859d0062d555c7d2694036069ee298d28d06cc74cfc222b",
+      "size": 23,
+      "format": "txt",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "TXT 含 NUL 填充；R1 去除 NUL",
+      "path": "damaged/txt/nul-padded.txt",
+      "expect": {
+        "read_ok": true,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "html-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ff2673cd5682f44d78c6e2d55bede29a4e31d26fa90c3603931e63c382bcede6",
+      "size": 33,
+      "format": "html",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "HTML 未闭合标签；R1 在 EOF 闭合元素",
+      "path": "damaged/html/unclosed.html",
+      "expect": {
+        "read_ok": true,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "md-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "83b10ce9eefff286e8609e573a71f0be00afa82c17ef36b497a9777fa2e6eada",
+      "size": 47,
+      "format": "md",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "Markdown 未闭合围栏；R1 在 EOF 闭合代码块",
+      "path": "damaged/md/unclosed-fence.md",
+      "expect": {
+        "read_ok": true,
+        "repair_level": "R1",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "pdf-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "45f8eb5aefe3a95d36d3721c35f84a6d180babb137aa4c7f5b0d08603910cc6b",
+      "size": 617,
+      "format": "pdf",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PDF xref 损坏；R2 走 R1 重建路径",
+      "path": "damaged/pdf/damaged-xref.pdf",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "fb2-damaged-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e73d662ece7e22cb1c70e8964f6e2dd2706ce1cfb6a5ca34e395c768c5dab45d",
+      "size": 115,
+      "format": "fb2",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "FB2 body 未闭合；R2 从原始字节打捞段落",
+      "path": "damaged/fb2/broken-body.fb2",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "mobi-damaged-05",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2f384cc686ab8c7a98063bc984e7c111f8cde8c11f6284565db20cdfc37d4c91",
+      "size": 4544,
+      "format": "azw3",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "AZW3 记录数清零；R2 从原始字节打捞 HTML",
+      "path": "damaged/mobi/broken-table.azw3",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R2",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "negative-docx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "426a62e9dcdb5c54f1524fb6f1399a08d466ecfccfe67aa6699c06312b92565e",
+      "size": 30,
+      "format": "docx",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "非 DOCX 字节；R1 必须显式失败",
+      "path": "damaged/negative/not-a-docx.docx",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": false,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "negative-pdf-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fd90ea0553e6804d7f3e3ebf9ebd422ef610e9a1d51759283e8f693352e594d8",
+      "size": 27,
+      "format": "pdf",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "非 PDF 字节；R1 必须显式失败",
+      "path": "damaged/negative/not-a-pdf.pdf",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": false,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "negative-epub-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1f6ea45fa656e69c1cfbfba390c8cad0e4923d4a0ccf7438eeb680c8199355d4",
+      "size": 28,
+      "format": "epub",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "非 EPUB 字节；R1 必须显式失败",
+      "path": "damaged/negative/not-an-epub.epub",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R1",
+        "repair_ok": false,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "pdf-damaged-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7dfde1c06a6c400d8606c330c93767e63619852b80d98b9cdaad6a09f30a3a69",
+      "size": 713,
+      "format": "pdf",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "PDF 页树为空但存在孤儿 Page 对象；R3 重建页树",
+      "path": "damaged/pdf/orphan-page.pdf",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R3",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "epub-damaged-03",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7f15e7d8735bfbd05b0e6eff0cf50b6eb2a0e0dec38cb31626561b42ec1be0b8",
+      "size": 1358,
+      "format": "epub",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "EPUB 缺少 OPF；R3 从章节文件重建 spine",
+      "path": "damaged/epub/missing-opf.epub",
+      "expect": {
+        "read_ok": false,
+        "repair_level": "R3",
+        "repair_ok": true,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "image-png-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b0983445ac87b3111b1b5b05805bdefece0ebfa2958b21a7c7de47bdb021bdb3",
+      "size": 81,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 image provider: 4x3 RGB PNG",
+      "path": "ci/image/test4x3.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "jpg",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-jpg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "18b966065e84832caa0b3e9bcabc372352857aec5297e03fe0ea87795659c9fc",
+      "size": 679,
+      "format": "jpg",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 image provider: 4x3 RGB JPEG",
+      "path": "ci/image/test4x3.jpg",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "jpg",
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "subtitle-srt-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "eb760a14bacff0a30d7e70cf4d0f833d18d87f88be94e4daa847975d158dbb6a",
+      "size": 78,
+      "format": "srt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 subtitle provider: two SRT cues",
+      "path": "ci/subtitle/basic.srt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "srt",
+          "vtt",
+          "ass",
+          "ttml"
+        ]
+      }
+    },
+    {
+      "id": "data-json-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "15e1e30bb58b9d29999c0efa8b0d800e7d91ed766e665d7c3e34fed8e3ce8c18",
+      "size": 33,
+      "format": "json",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 data provider: small nested JSON object",
+      "path": "ci/data/basic.json",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "json",
+          "yaml",
+          "toml"
+        ]
+      }
+    },
+    {
+      "id": "text-rtf-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1861fe67ad23c3f6eb4b3973464c802e12d66e06e3321a7a3e04b2e3c4cda3cb",
+      "size": 36,
+      "format": "rtf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 text provider: small RTF with bold run",
+      "path": "ci/text/basic.rtf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "md",
+          "html",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "comic-cbz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6bf0ba2af8b083bff2e4f48028ec45ff17b1ba737c0a17701a87b9a2e27f3b3a",
+      "size": 341,
+      "format": "cbz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 comic provider: two PNG pages in CBZ",
+      "path": "ci/comic/sample.cbz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx",
+          "epub"
+        ]
+      }
+    },
+    {
+      "id": "archive-zip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c3dd76d7ac77e111ec49e3b17edad398ebe147d69ecb3056eb1b9daf5db623aa",
+      "size": 132,
+      "format": "zip",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 archive provider: one-entry ZIP listing",
+      "path": "ci/archive/sample.zip",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "page-djvu-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "62130e3ea27ea3883362422007716e2c6871fc5ef3bd7027fe07088b02917384",
+      "size": 68,
+      "format": "djvu",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 page provider: 1-bit DjVu fixture",
+      "path": "ci/page/bitonal.djvu",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "page-pdg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9129898a371eaaae4a211e4f6c21d9704e3cff7851467fee43c94c2da7472f64",
+      "size": 217,
+      "format": "pdg",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 page provider: synthetic type-0 PDG wrapping a 4x3 PNG",
+      "path": "ci/page/sample.pdg",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "vector-svg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1d8727cd89eeae4458a47088ea03237cad155706ca3c08c11777c565b00a7703",
+      "size": 167,
+      "format": "svg",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 vector provider: rect+circle SVG",
+      "path": "ci/vector/sample.svg",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "vector-dxf-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9e7a7fa3a372eec40665f56f29ed36148238877156ebf05cd1a1bda47c0a3ea8",
+      "size": 175,
+      "format": "dxf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 vector provider: line+circle+TEXT DXF",
+      "path": "ci/vector/sample.dxf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "vector-svgz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dfbffc2b2dad16c28dcfc85af02fc25ec4cad4c3b31920da4d6b932827a7421d",
+      "size": 152,
+      "format": "svgz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 vector provider: gzip SVG",
+      "path": "ci/vector/sample.svgz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "audio-wav-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "86b5f5a4a69b226cef532cb4019df8ff0c08a804fa919af5d116e6e257cd9eac",
+      "size": 60,
+      "format": "wav",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 audio provider: 8 kHz mono PCM WAV metadata",
+      "path": "ci/audio/sample.wav",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "md",
+          "html"
+        ]
+      }
+    },
+    {
+      "id": "sheet-csv-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ccfebb8dffeb2a8b5c9f23f62e1241a36d71deea8d4666ce49dcc36b96c8a415",
+      "size": 55,
+      "format": "csv",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 spreadsheet provider: quoted CSV",
+      "path": "ci/spreadsheet/sample.csv",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "csv",
+          "tsv"
+        ]
+      }
+    },
+    {
+      "id": "sheet-xls-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a7da4a9208468636d5bfab2f881bddc9f0f2a72e66825a5ea3a05e8e44d79e92",
+      "size": 5632,
+      "format": "xls",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 spreadsheet provider: BIFF8 merged cells",
+      "path": "ci/spreadsheet/merged.xls",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "csv",
+          "tsv"
+        ]
+      }
+    },
+    {
+      "id": "ebook-mdx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "19b0906a0a205a9806078d58fb25e1f0815b09d162833bc5d514b5ad332dd989",
+      "size": 841,
+      "format": "mdx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 ebook extras: MDict fixture",
+      "path": "ci/ebook/tiny.mdx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "ebook-txtz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "0352967f8da5e7b1b8464da92880090ac2a569340870a3992644ae8596592bf5",
+      "size": 130,
+      "format": "txtz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 ebook extras: TXTZ",
+      "path": "ci/ebook/sample.txtz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "ebook-htmlz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6673ae0f514a9d0bf67df53d41f5fe73a042a6e141a380ed0a07ee81111524c7",
+      "size": 162,
+      "format": "htmlz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 ebook extras: HTMLZ",
+      "path": "ci/ebook/sample.htmlz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "ebook-pmlz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1c4d36fbac77be8d9d3732dd78793b136de26e64c4227de9932984d2b9b6e256",
+      "size": 133,
+      "format": "pmlz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 ebook extras: PMLZ",
+      "path": "ci/ebook/sample.pmlz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "office-eml-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1e87cf9ca7690f67ff2fe7c80ca70db16d7bd0d45022a902b83e2381b18615dc",
+      "size": 838,
+      "format": "eml",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 office extras: EML with attachments",
+      "path": "ci/office/attachments.eml",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "office-hwpx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a86cb3e2ecb7c5c10338263332d2bc6428c950c67f88713fb3ea61aeb0eed3b3",
+      "size": 1767,
+      "format": "hwpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 office extras: HWPX alignment fixture",
+      "path": "ci/office/align.hwpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "txt",
+          "html",
+          "md"
+        ]
+      }
+    },
+    {
+      "id": "xps-text-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7093a37d33cf94c51f6d703ad447d42c938f27f290069d9ff833204d8d0072fa",
+      "size": 2132,
+      "format": "xps",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 XPS provider: Glyphs text page",
+      "path": "ci/xps/sample.xps",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "pdf",
+          "docx",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "xps-image-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "97f9cf20e07a3fba4cc2386363cafabc122a7f94a6a356150cc75d1e00441d70",
+      "size": 2554,
+      "format": "xps",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "v0.4 XPS provider: ImageBrush + Glyphs",
+      "path": "ci/xps/image.xps",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "real-pdf-rfc2616",
+      "url": "https://www.rfc-editor.org/rfc/rfc2616.pdf",
+      "license": "IETF-Trust",
+      "sha256": "4b992042e3a18f1bb8cebbd0916c66b89b4ab179d75d552a85f48f83a222e631",
+      "size": 550558,
+      "format": "pdf",
+      "category": "real",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "open-web",
+      "notes": "RFC 2616 HTTP/1.1, 114 real pages, classic xref",
+      "path": "real/pdf/rfc2616.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "pdf",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "real-pdf-w3c-dummy",
+      "url": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "license": "W3C-Test-Suite",
+      "sha256": "3df79d34abbca99308e79cb94461c1893582604d68329a41fd4bec1885e6adb4",
+      "size": 13264,
+      "format": "pdf",
+      "category": "real",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "open-web",
+      "notes": "W3C PDF test document with real metadata",
+      "path": "real/pdf/w3c-dummy.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "pdf",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "real-docx-poi",
+      "url": "https://raw.githubusercontent.com/apache/poi/trunk/test-data/document/sample.docx",
+      "license": "Apache-2.0",
+      "sha256": "be4fc1bf778ad8183f714e09b9df40669de34e9ecbc3adecfc8953f00749036f",
+      "size": 14860,
+      "format": "docx",
+      "category": "real",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "open-web",
+      "notes": "Apache POI real DOCX sample",
+      "path": "real/office/sample.docx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "docx",
+          "html",
+          "txt",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "real-xls-poi",
+      "url": "https://raw.githubusercontent.com/apache/poi/trunk/test-data/spreadsheet/Simple.xls",
+      "license": "Apache-2.0",
+      "sha256": "2b5ec8298bacffdca61c50f6f7607da0a4e63cf76fa011c62f203e6a66bc072a",
+      "size": 13824,
+      "format": "xls",
+      "category": "real",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "open-web",
+      "notes": "Apache POI real BIFF8 XLS sample",
+      "path": "real/sheet/Simple.xls",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "csv",
+          "tsv"
+        ]
+      }
+    },
+    {
+      "id": "page-pdz-image-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "076edf2dff892a8b99d204c0a926cc326945ebab5d6c7df3bbd48aae8372b858",
+      "size": 379,
+      "format": "pdz",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic-generator",
+      "notes": "three PNG members; TEA-128 catalog; generated by tools/make_pdz_fixtures.py",
+      "path": "ci/page/pdz-image.pdz",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "pdf",
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "page-pdz-damaged-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "94f3c3163ef1af4b32a19226910201aea2e65187b77e3b15fb35a93ee4980672",
+      "size": 199,
+      "format": "pdz",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic-generator",
+      "notes": "catalog offset points past EOF",
+      "path": "damaged/page/pdz-damaged.pdz",
+      "expect": {
+        "read_ok": false,
+        "convert_targets": []
+      }
+    },
+    {
+      "id": "page-pdz-negative-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9a7a0e85e0735a6cc845bca968699d7be3a8d29b806e51a016a39e32917c7aa4",
+      "size": 109,
+      "format": "pdz",
+      "category": "damaged",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic-generator",
+      "notes": "magic matches but the container is not a PDZ",
+      "path": "damaged/page/not-a-pdz.pdz",
+      "expect": {
+        "read_ok": false,
+        "repair_ok": false,
+        "convert_targets": []
+      }
+    }
+  ]
+}

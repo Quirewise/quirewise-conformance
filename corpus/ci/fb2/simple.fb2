@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0">
+<description><title-info><book-title>Simple FB2</book-title>
+<author><first-name>Simple</first-name><last-name>Author</last-name></author>
+<lang>en</lang></title-info></description>
+<body><section><title><p>Simple FB2</p></title>
+<p>First paragraph.</p><p>Second paragraph.</p></section></body>
+</FictionBook>

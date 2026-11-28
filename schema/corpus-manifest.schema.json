@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quirewise.dev/schema/corpus-manifest-1.0.json",
+  "title": "Quirewise corpus manifest v1",
+  "type": "object",
+  "required": ["schema_version", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "description": { "type": "string" },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/entry" }
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "id",
+        "url",
+        "license",
+        "sha256",
+        "size",
+        "format",
+        "category",
+        "pii",
+        "redistribution",
+        "acquired_from",
+        "notes"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 1 },
+        "url": { "type": "string" },
+        "license": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "size": { "type": "integer", "minimum": 0 },
+        "format": { "type": "string", "minLength": 1 },
+        "category": {
+          "enum": ["ci", "real", "full", "holdout", "damaged", "synthetic"]
+        },
+        "pii": { "type": "boolean" },
+        "redistribution": {
+          "enum": ["redistributable", "local-only", "hash-only"]
+        },
+        "acquired_from": { "type": "string" },
+        "notes": { "type": "string" },
+        "path": {
+          "type": "string",
+          "description": "Repository relative path of the fixture (extension to the plan fields, required for redistributable entries)."
+        },
+        "expect": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "Conformance expectations for this entry (extension to the plan fields).",
+          "properties": {
+            "read_ok": { "type": "boolean" },
+            "convert_targets": {
+              "type": "array",
+              "items": { "type": "string" }
+            },
+            "repair_level": { "enum": ["R1", "R2", "R3"] },
+            "repair_ok": { "type": "boolean" }
+          }
+        }
+      }
+    }
+  }
+}

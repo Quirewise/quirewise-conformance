@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "note": "Optional pinned external oracle configuration (plan §12.6). Tools are development/CI only and offline; missing tools are skipped. Install one or more to enable the external-oracle gate; versions should be pinned in CI images. pdfinfo is implemented but not enabled here: the local Windows build crashes even on a minimal PDF.",
+  "oracles": [
+    {
+      "name": "pypdf",
+      "formats": [
+        "pdf"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install 'pypdf>=4,<5'"
+    },
+    {
+      "name": "mutool",
+      "formats": [
+        "pdf"
+      ],
+      "version": "pinned in CI image",
+      "install": "apt-get install mupdf-tools"
+    },
+    {
+      "name": "qpdf",
+      "formats": [
+        "pdf"
+      ],
+      "version": "pinned in CI image",
+      "install": "apt-get install qpdf"
+    },
+    {
+      "name": "epubcheck",
+      "formats": [
+        "epub"
+      ],
+      "version": "pinned in CI image",
+      "install": "download epubcheck jar and wrapper"
+    },
+    {
+      "name": "ebook-meta",
+      "formats": [
+        "epub",
+        "mobi",
+        "azw3"
+      ],
+      "version": "pinned in CI image",
+      "install": "apt-get install calibre"
+    },
+    {
+      "name": "pandoc",
+      "formats": [
+        "docx",
+        "epub",
+        "html",
+        "md"
+      ],
+      "version": "pinned in CI image",
+      "install": "apt-get install pandoc"
+    },
+    {
+      "name": "python-docx",
+      "formats": [
+        "docx"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install python-docx"
+    },
+    {
+      "name": "openpyxl",
+      "formats": [
+        "xlsx"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install openpyxl"
+    },
+    {
+      "name": "python-pptx",
+      "formats": [
+        "pptx"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install python-pptx"
+    },
+    {
+      "name": "lxml-html",
+      "formats": [
+        "html"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install lxml"
+    },
+    {
+      "name": "markdown",
+      "formats": [
+        "md"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install markdown"
+    },
+    {
+      "name": "charset-normalizer",
+      "formats": [
+        "txt"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install charset-normalizer"
+    },
+    {
+      "name": "ebooklib",
+      "formats": [
+        "epub"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install ebooklib"
+    },
+    {
+      "name": "mobi",
+      "formats": [
+        "mobi"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install mobi"
+    },
+    {
+      "name": "mobi-structural",
+      "formats": [
+        "azw3"
+      ],
+      "version": "pinned in CI image",
+      "install": "python3 -m pip install mobi",
+      "note": "header/text-record structural validation; full KF8 extraction is not performed"
+    }
+  ]
+}

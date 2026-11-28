@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "note": "Frozen at G0 (docs/plan/v0.4/CORPUS_POLICY.md §9). Structure and determinism gates are enforced by runner.py from G1; numeric corpus and performance gates are asserted once the T1 providers exist (G2/G3). Thresholds may only change through an ADR.",
+  "gates": {
+    "read_success_rate_percent": 100,
+    "convert_success_rate_percent": 100,
+    "determinism_percent": 100,
+    "undeclared_content_loss": 0,
+    "external_oracle_parse_success_percent": 100,
+    "sanitizer_reports": 0,
+    "fuzz_crashes": 0,
+    "fuzz_leaks": 0,
+    "resource_limit_false_negatives": 0,
+    "repair_false_repair_rate_percent": 0
+  },
+  "performance": {
+    "note": "Quality-attribute budgets, not time estimates. Measured by conformance from G2.",
+    "p95_latency_ms_ci_max": 200,
+    "peak_memory_mb_ci_max": 256,
+    "peak_memory_mb_per_1000_pages_max": 64,
+    "streaming_peak_memory_multiple_of_file_size_max": 2
+  },
+  "corpus": {
+    "ci_entries_target": 2000,
+    "full_entries_target": 10000,
+    "holdout_entries_target": 500
+  }
+}

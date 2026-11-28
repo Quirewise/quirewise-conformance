@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:xlink="http://www.w3.org/1999/xlink">
+<description>
+<title-info>
+<genre>prose</genre>
+<author><first-name>Fb</first-name><last-name>Author</last-name></author>
+<book-title>FB2 Book</book-title>
+<annotation><p>An FB2 annotation.</p></annotation>
+<lang>en</lang>
+</title-info>
+<document-info>
+<author><nickname>fixtures</nickname></author>
+<program-used>quirewise-fixtures</program-used>
+<date value="2026-07-01">2026-07-01</date>
+<id>fb2-1</id>
+<version>1.0</version>
+</document-info>
+</description>
+<body>
+<title><p>Main Title</p></title>
+<section>
+<title><p>Chapter One</p></title>
+<p>First paragraph with <emphasis>italic</emphasis> and <strong>bold</strong> and <a xlink:href="https://quirewise.example/fb2">link</a>.</p>
+<epigraph><p>Epigraph text.</p></epigraph>
+<poem><stanza><title><p>Poem Title</p></title><v>First verse</v><v>Second verse</v></stanza></poem>
+<table><tr><th>Name</th><th>Value</th></tr><tr><td>System</td><td>Quirewise</td></tr></table>
+<image xlink:href="#cover.png" alt="Cover image"/>
+</section>
+<section><title><p>Chapter Two</p></title><p>Second chapter.</p></section>
+</body>
+<binary id="cover.png" content-type="image/png">iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==</binary>
+</FictionBook>
