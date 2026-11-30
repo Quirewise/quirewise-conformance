@@ -107,6 +107,14 @@ class Runner:
     def load_manifest(self):
         with open(self.args.corpus, "r", encoding="utf-8") as handle:
             manifest = json.load(handle)
+        excluded = set(getattr(self.args, "exclude_format", None) or [])
+        if excluded:
+            manifest["entries"] = [
+                entry
+                for entry in manifest.get("entries", [])
+                if entry.get("format") not in excluded
+            ]
+            print("excluding corpus formats: %s" % ", ".join(sorted(excluded)))
         return manifest
 
     def load_configuration(self):
@@ -917,6 +925,13 @@ def main():
             os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "schema"
         ),
         help="directory with the IR and provider-descriptor JSON schemas",
+    )
+    parser.add_argument(
+        "--exclude-format",
+        action="append",
+        default=[],
+        metavar="FORMAT",
+        help="skip corpus entries whose format is FORMAT (repeatable)",
     )
     args = parser.parse_args()
     try:
