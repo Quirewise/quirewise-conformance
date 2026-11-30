@@ -109,6 +109,10 @@ python runner.py --quirewise path/to/quirewise.exe \
 Exit code 0 means every case passed; the report is written either way. The
 report is deterministic except for `elapsed_ms`.
 
+Without the private PDG/PDZ package, the public gate runs the same corpus with
+`--exclude-format pdg --exclude-format pdz`; every remaining case must still
+pass.
+
 With CMake:
 
 ```powershell
