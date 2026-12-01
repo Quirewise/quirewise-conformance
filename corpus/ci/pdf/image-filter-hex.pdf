@@ -1,0 +1,35 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 32 24] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /XObject /Subtype /Image /Width 8 /Height 6 /ColorSpace /DeviceRGB /BitsPerComponent 8 /Length 289 /Filter /ASCIIHexDecode >>
+stream
+000080200080400080600080800080a00080c00080e00080002880202880402880602880802880a02880c02880e02880005080205080405080605080805080a05080c05080e05080007880207880407880607880807880a07880c07880e0788000a08020a08040a08060a08080a080a0a080c0a080e0a08000c88020c88040c88060c88080c880a0c880c0c880e0c880>
+endstream
+endobj
+5 0 obj
+<< /Length 28 >>
+stream
+q 32 0 0 24 0 0 cm /Im0 Do Q
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000243 00000 n 
+0000000700 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+778
+%%EOF

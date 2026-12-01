@@ -2041,6 +2041,4327 @@
         "repair_ok": false,
         "convert_targets": []
       }
+    },
+    {
+      "id": "image-dds-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2e5f14bf0a49ca03bf34c8769a041076800c51d64f5fe0036d743b45bb9c26c4",
+      "size": 512,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 DDS (DXT1)",
+      "path": "ci/image/sample32x24.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-pfm-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "46e899c276e9088dfaff66238cad6210d214f8afaacfdabf54154878786a0995",
+      "size": 9229,
+      "format": "pfm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 PFM (little-endian float)",
+      "path": "ci/image/sample32x24.pfm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-ras-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "31376d40c2bc9a4f2d1f78dbaaf051f894f493542857e313f21c4e34b8fedb3c",
+      "size": 2336,
+      "format": "ras",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 Sun raster",
+      "path": "ci/image/sample32x24.ras",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-wbmp-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "738f296967d6658abe086247a14c0d0d532c9de8c739d0267188c2fae5e36cc8",
+      "size": 100,
+      "format": "wbmp",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 WBMP (1-bit)",
+      "path": "ci/image/sample32x24.wbmp",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-xbm-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "449d5ceb62af1bed0411937d5c229871deac771c8c2ee1c5201359017767c300",
+      "size": 684,
+      "format": "xbm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 XBM (1-bit)",
+      "path": "ci/image/sample32x24.xbm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-pam-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "0e01f6be95f67762b533a36a4e7009e5289a3a4fa2627a4ab7744aebcadbc327",
+      "size": 4671,
+      "format": "pam",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 PAM (P7)",
+      "path": "ci/image/sample32x24.pam",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-pnm-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bbab8ae77b702d6a99e74dc0d8ec35aaedccbe0424c6dfba8b8c2fab8ef69e46",
+      "size": 4623,
+      "format": "pnm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 PNM (P6)",
+      "path": "ci/image/sample32x24.pnm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-cur-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e694e477a1498eb1c296b104c64657f25f291f5f1af7ffe0de999fc8ac5e35d8",
+      "size": 3230,
+      "format": "cur",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 CUR cursor",
+      "path": "ci/image/sample32x24.cur",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-mng-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b04402f937aca19f8be8c89c246f766d557a8649f72a0dd6ca4204384bb7fa54",
+      "size": 228,
+      "format": "mng",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 MNG",
+      "path": "ci/image/sample32x24.mng",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-jp2-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "35be863c89a27755f5d6018a335558e0442a36a7d8d13ef17cfbd5945d6b1a8b",
+      "size": 412,
+      "format": "jp2",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 JPEG 2000 with 16-bit MCT",
+      "path": "ci/image/sample32x24.jp2",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-psb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7ddb5b1f055b14985be62bbd44f71bd922b21959a62937e3bcceeb1ff20f40a4",
+      "size": 1580,
+      "format": "psb",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x16 PSB with 16-bit samples",
+      "path": "ci/image/psb16_16x16.psb",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-xpm-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e867b38323819ce617590b15ac601cee87afd22824185bc9cb733ab1383bf7c4",
+      "size": 1326,
+      "format": "xpm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 XPM with X11 colour names",
+      "path": "ci/image/sample32x24.xpm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-miff-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3924e9672fe2c1985bfe69479dabea02bf1593085f36c9d2b7141a94517eeb82",
+      "size": 5463,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 MIFF with 16-bit samples",
+      "path": "ci/image/miff16_32x24.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "image-exr-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "0dc3452e7cf0c92fb6627bb5d5beaa89784a8fe5d7359cd1db955fdc77061521",
+      "size": 773,
+      "format": "exr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 half-float EXR with ZIP compression and predictor",
+      "path": "ci/image/exr_half_zip_32x24.exr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "424799a30c7615620bf994d7d0b4aeeb8ca0ed706f7669b9e98ff9682fc3293a",
+      "size": 2463,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: single-page PDF whose image XObject is DCTDecode JPEG",
+      "path": "ci/pdf/image-jpeg.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-chain-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1367176412e8dbcd52669ec54e65fc52a666a8c17109d9249a755493cd6006d6",
+      "size": 1110,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with [/ASCII85Decode /DCTDecode] chain",
+      "path": "ci/pdf/image-chain-a85-dct.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-cmyk-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "04f2ead9f89a1a65fdcc1dbc4d7745781430c6851523dabeaaa31dae277f757e",
+      "size": 708,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with raw 8-bit DeviceCMYK samples",
+      "path": "ci/pdf/image-raw-cmyk.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-rgb16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "12a60bfb8af88dcf867fa25fcf2ab183fcf1086ecb597c956ddc329b784b2cf5",
+      "size": 740,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with raw 16-bit DeviceRGB samples",
+      "path": "ci/pdf/image-raw-rgb16.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "image-dcm-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d8815425a31c23b4ae54198557778408c664a01f8e7cab59037a389ba6fa5a8d",
+      "size": 282,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 5x4 explicit-VR little-endian DICOM, MONOCHROME2",
+      "path": "ci/image/dcm-gray8_5x4.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-indexed8-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c1da2c31ab853e71bda1ace655b01ee26dddcee80c47e8affa9accc36f5c4866",
+      "size": 701,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with an 8-bit Indexed palette",
+      "path": "ci/pdf/image-indexed8.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-indexed1-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8f689bd7698d8ee50a5818510f5630a84390ace57488aebe4f4777dc301dadc2",
+      "size": 676,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with packed 1-bit Indexed palette",
+      "path": "ci/pdf/image-indexed1.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-gray1-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "69b9a584bd88f0782af36a8c0b15791597c417ddf8d79c92f44b8465024b85be",
+      "size": 663,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF 1-bit DeviceGray image with /Decode [1 0]",
+      "path": "ci/pdf/image-gray1-inverted.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "bmp-rle8-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9c04595e95f90f67bbbd00e20329739ec1e655cd1bba6242c4ce7ee48796d872",
+      "size": 1128,
+      "format": "bmp",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 BI_RLE8 BMP",
+      "path": "ci/image/bmp_rle8_16x12.bmp",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "tiff-tiled-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4b82fdccc5252ae4d38e4291880fd96007e2453c588167c6dd30dffa7d4de976",
+      "size": 436,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 tiled (16x16 tiles) LZW TIFF",
+      "path": "ci/image/tiff_tiled_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "ico-multi-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "baeb5ed4bd8baf488fae44fa1de56c83557c14bce770552fa051f442ab7dc283",
+      "size": 15086,
+      "format": "ico",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: multi-size ICO (16/32/48); the largest entry is decoded",
+      "path": "ci/image/ico_multi_16_32_48.ico",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-lab-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6ce2679d5f79c28c69093b33cb89dc3771305c92563c2a01629bddcf00c4d285",
+      "size": 896,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with a Lab colour space",
+      "path": "ci/pdf/image-lab.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-calgray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c52e14f24d66cb8c13023a2ac2c5d24e28c37307dd3d23a39e858fa761ad5a4f",
+      "size": 755,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with a CalGray colour space",
+      "path": "ci/pdf/image-calgray.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-smask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "22995f05f486fbbbf4acf96ff1709f22b8d17b49d5c08d13fc5fcd24169e161d",
+      "size": 1077,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with an /SMask alpha channel",
+      "path": "ci/pdf/image-smask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-reals-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d4ac277ed8bfdccd5cd98a8ce7c30cc08e75e775c5fc4bed3c08438ffb194c05",
+      "size": 842,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF with a fractional /MediaBox to cover real-number parsing",
+      "path": "ci/pdf/page-reals.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "tiff-g4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1a02161b8fe4d26d5e2201709f88507470537f933792b9e11052096af1e2412f",
+      "size": 224,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 64x48 Group 4 (T.6) CCITT compressed bilevel TIFF",
+      "path": "ci/image/tiff_g4_64x48.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "tiff-g3-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d9486902e0058a2105de1af4e6174532fd51a24626809896b44a54ad568901d3",
+      "size": 468,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 64x48 one-dimensional Group 3 (T.4) Fax compressed TIFF",
+      "path": "ci/image/tiff_g3_64x48.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "docx"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-mask-key-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fa85934f18867762275a5a19787216ece7b29344b2d8aaafd5a73e88a63e1c9d",
+      "size": 862,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF image XObject with a /Mask colour-key array",
+      "path": "ci/pdf/image-mask-key.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-stencil-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "457786ba452a3b3059fd990ad0f62b6fbc0e0970fe8c62c246abd56f2cc29a3d",
+      "size": 657,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF /ImageMask true stencil mask image",
+      "path": "ci/pdf/image-mask-stencil.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "txt"
+        ]
+      }
+    },
+    {
+      "id": "tiff-g32d-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2a5cae7bdb77a135d82b35290603eaee977cd9151ab32aef2f85faaa757d5b5b",
+      "size": 615,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 64x48 two-dimensional Group 3 (T.4) TIFF",
+      "path": "ci/image/tiff_g32d_64x48.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-g32d-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "20ca750bd658539fb0f4cd1eebef401935045d76d49660ac1d712cf499603a9a",
+      "size": 1137,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: PDF /CCITTFaxDecode with K = 1 (two-dimensional Group 3)",
+      "path": "ci/pdf/image-ccitt-g32d.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dds-dxt3-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "71a5ffc8e4dfc052e1d43ed274cb8fef945349a7dcc5c294c0fc8fc9e07c1fac",
+      "size": 192,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 DXT3 (BC2) with 4-bit alpha",
+      "path": "ci/image/dds_dxt3_8x8.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dds-dxt5-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "30e91e978ec7cc18f300d4609149d451500ad6b24c9b047bb58fd8eeaf7ffe10",
+      "size": 320,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 DXT5 (BC3)",
+      "path": "ci/image/dds_dxt5_16x12.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dds-bc4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "af35107dbd234b480dd8bed323c297cb0411756f21e2c43d75e437f91edd9546",
+      "size": 160,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 BC4 (ATI1) single-channel",
+      "path": "ci/image/dds_bc4_8x8.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dds-bc5-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7fcc14f0d6cabb08ab899a28d124e6467b121014c6041955fcd73fc1eb258fa9",
+      "size": 192,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 BC5 (ATI2) two-channel",
+      "path": "ci/image/dds_bc5_8x8.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dds-rgb24-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d7a3bb96737a432689ecca93ffb3f524338c399df45ec668e92ac253aeeac28d",
+      "size": 383,
+      "format": "dds",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 uncompressed 24-bit DDS",
+      "path": "ci/image/dds_rgb24_8x8.dds",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "jng-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a9c5607e8cc91a7b31340aead70873cd5d17a9863ee16a054ad1ba4cf461d650",
+      "size": 376,
+      "format": "jng",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 JNG (colour JPEG in JDAT)",
+      "path": "ci/image/jng_rgb_8x6.jng",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "jng-alpha-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9b5103079c9030342d0eec0cad210ba704b68226830ed4a4fef8c2602adce14d",
+      "size": 548,
+      "format": "jng",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 JNG with a JDAA alpha JPEG",
+      "path": "ci/image/jng_alpha_8x6.jng",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-float32-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8bac946f762276dcfafc0d5754d5fe2064f382a7ad9046b79648cb1febce7437",
+      "size": 2634,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 32-bit IEEE float RGB TIFF",
+      "path": "ci/image/tiff_float32_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-float32-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "60aadcb9a89be12ff3b09bf73dd53516133d78c1b6e537eae8cfbdb6cb23fd1d",
+      "size": 974,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 32-bit IEEE float grayscale TIFF",
+      "path": "ci/image/tiff_gray_float_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-cmyk-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "86bc74c6fee2684f859898d72a9fb4136a08b95963792da759afb9d18a300635",
+      "size": 640,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 8-bit CMYK PSD (solid red)",
+      "path": "ci/image/psd_cmyk_8x8.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-cmyk16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c69db35397e535b72417e751b57dc0131cf1326b362476fbe55f1c5bac3ecf7b",
+      "size": 1134,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 16-bit CMYK PSD (gradient)",
+      "path": "ci/image/psd_cmyk16_16x12.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-lab-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e991ef163e4daaf43e8e8ff09b53abb24c62aedd35f96c6212e2c9e70dd14052",
+      "size": 64,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 4x2 8-bit Lab PSD",
+      "path": "ci/image/psd_lab8_4x2.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-lab16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4302992bf9b5a84a5812cf7f81cd607144428f11e62505946496488e187165a7",
+      "size": 88,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 4x2 16-bit Lab PSD",
+      "path": "ci/image/psd_lab16_4x2.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6caf0fdb22a2576e9b4062947e63462c5ad7aaa7f495857f892954426dbbc809",
+      "size": 360,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x8 16-bit grayscale PSD",
+      "path": "ci/image/psd_gray16_8x8.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-cmyk-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "81868f11ec753aaf414c95b10ddf0cb59f7a9f35f8fa0e57c16cbfa3a900ba55",
+      "size": 1046,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 8-bit CMYK TIFF",
+      "path": "ci/image/tiff_cmyk8_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-cmyk16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7f185b8ba370a189807714677d0fd41fd2c1627d7873c6d8df8b6bfd6bd09ec9",
+      "size": 416,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 16-bit LZW CMYK TIFF",
+      "path": "ci/image/tiff_cmyk16_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-cmyk-jpeg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dba49fb401d672c84f3fbcb77cf950c0cd12b4f7d3adfb37d66c107ab82113cc",
+      "size": 730,
+      "format": "tif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 CMYK JPEG-compressed TIFF",
+      "path": "ci/image/tiff_cmyk_jpeg_16x12.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-indexed-lab-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "978fce545b3de167ffb0891bc4772a8145145983e4c612a496fc1e2153c70a08",
+      "size": 762,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: /Indexed palette with a Lab base space",
+      "path": "ci/pdf/image-indexed-lab.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-inline-raw-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bad827203738f2af52aff47878b6133f5445d1d916d2af23ed728f28f9dcce7b",
+      "size": 660,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image: raw RGB",
+      "path": "ci/pdf/image-inline-raw.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-inline-dct-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7e9d64afe7909d23d8028677835b7e6dfe815b139ec33855b9df1e56ec815c66",
+      "size": 779,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image: DCTDecode JPEG",
+      "path": "ci/pdf/image-inline-dct.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-image-inline-flate-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3db0ea1205117562f2f6b21ba93548e45249f69ccf4fff443cc8fcda9142c5de",
+      "size": 578,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image with a FlateDecode filter",
+      "path": "ci/pdf/image-inline-flate.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "hdr-rle-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c14e810580aa6cb2baed492e0fa51d7bf695598273877ae0901f84e4e946f3f0",
+      "size": 273,
+      "format": "hdr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 RLE-encoded Radiance HDR",
+      "path": "ci/image/hdr_rle_24x16.hdr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "hdr-flat-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4634d0fdc94c036262173e9d2019fdc14e7817834776381c938a1b2d8588de2f",
+      "size": 237,
+      "format": "hdr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 flat (non-RLE) RGBE HDR",
+      "path": "ci/image/hdr_flat_8x6.hdr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fits-16bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a684beb431da84103c5d7bf02c7a36bc6937916270ad18279a02a293930c769e",
+      "size": 5760,
+      "format": "fits",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 16-bit integer FITS",
+      "path": "ci/image/fits_16bit_8x6.fits",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fits-8bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "be0af0edc38198ea539c4a8cddca723218652063ceeef3acfd40b49ff872f9ba",
+      "size": 5760,
+      "format": "fits",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x4 8-bit integer FITS",
+      "path": "ci/image/fits_8bit_8x4.fits",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fits-float-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "860a24d98d7bc650f6284ec4c1c1ab84040b86a005733b8e63b5e064c9418752",
+      "size": 5760,
+      "format": "fits",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x4 float32 FITS",
+      "path": "ci/image/fits_float32_8x4.fits",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "cals-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c85e4a4e52f5dee09a0072dd0ac093f910d4f8c0c600ce39b2ee80133b4b8f6d",
+      "size": 2081,
+      "format": "cal",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 64x48 CALS type 1 (CCITT G4 raster)",
+      "path": "ci/image/cals_64x48.cal",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "vicar-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "035e35649b70b560da3b9626de021ce830ca3142b10411cef7c1527fedd1203c",
+      "size": 4288,
+      "format": "vic",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 VICAR BYTE image",
+      "path": "ci/image/vicar_16x12.vic",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "vicar-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ab26dd1b668054813ca0e19676af16b49504d5333abc6c0bac9917acba99af3d",
+      "size": 4144,
+      "format": "vic",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 grayscale VICAR BYTE image",
+      "path": "ci/image/vicar_8x6_gray.vic",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-encap-jpeg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2e21dd3bc015c58434c56c88a380d1741dd1d72aa37dc69e804b0fe25274e7d0",
+      "size": 624,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 DICOM with encapsulated JPEG pixel data",
+      "path": "ci/image/dcm_encap_jpeg_16x12.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-encap-j2k-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dfd5d3224eef33987b4c2ebee2f244e3551227f29bf5e24a21f2042caf045a5a",
+      "size": 522,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 DICOM with encapsulated JPEG 2000 pixel data",
+      "path": "ci/image/dcm_encap_j2k_16x12.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-rle-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c4218716d54975c2cfabefb3c1656b9303c85a7d6bb226ee5cadee7c8151503d",
+      "size": 491,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 DICOM RLE transfer syntax, 8-bit RGB",
+      "path": "ci/image/dcm_rle_rgb_8x6.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-rle-gray16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "aeeebc8402c9264e8eb276898c41f7e0cc091dee55c02b2b5414051e57d8c508",
+      "size": 450,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 DICOM RLE transfer syntax, 16-bit grayscale",
+      "path": "ci/image/dcm_rle_gray16_8x6.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-8bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "61033b20a07f1261dbc40ee9f88e399664b1c1955e03062b2d4d89e5b1a4f7db",
+      "size": 8768,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 8-bit RGB DPX",
+      "path": "ci/image/dpx_8bit_16x12.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-16bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8fd2df34801b541bb22283f1ed21754fe25927cb169accb21960fab4c276ce9d",
+      "size": 9344,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 16-bit RGB DPX",
+      "path": "ci/image/dpx_16bit_16x12.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-10bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4eb1279a57bfe848a9bd196623e8ed4debdaa18d50c5c368b21f5cf6632cdd50",
+      "size": 8960,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 10-bit RGB DPX",
+      "path": "ci/image/dpx_10bit_16x12.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6f9bcfc9f7191005623ff51ff2dafeed318a8a167efcf385e1ca920f2c400105",
+      "size": 8384,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 grayscale DPX",
+      "path": "ci/image/dpx_gray_16x12.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-rgba-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "aabccbbab801c886f9bd3c3b2c30dd4533a1b0c58ef2dc98a5ef47f1c0fe125d",
+      "size": 8960,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 RGBA DPX",
+      "path": "ci/image/dpx_rgba_16x12.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "avs-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d6ef3dda4f0b3f25cc259cba5ad72069419bd1858a4e0b88ff892d5d4c8abbc1",
+      "size": 200,
+      "format": "avs",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 AVS X RGBA image",
+      "path": "ci/image/avs_8x6.avs",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "mtv-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9330aa6f015745863ac3e60892cd490d1fefa10b31abca4241e2782eceae3264",
+      "size": 148,
+      "format": "mtv",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 MTV RGB image",
+      "path": "ci/image/mtv_8x6.mtv",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dib-24bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "adb061f24e51dfcd893d9fb42122986ff0879c92ee2778ca9ba9a9f6ce248b04",
+      "size": 184,
+      "format": "dib",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 24-bit DIB",
+      "path": "ci/image/dib_24bit_8x6.dib",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dib-rle8-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3327644d397a49df9341d5d9aa2f543afb7adc04f4845a3590369e87b86c1ce0",
+      "size": 1090,
+      "format": "dib",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 8-bit RLE DIB",
+      "path": "ci/image/dib_rle8_8x6.dib",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dib-1bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3fd37bfd5b4ce8b650efe6e96bd0e617818034699c60cacab008f749c0eb5343",
+      "size": 72,
+      "format": "dib",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 bilevel DIB",
+      "path": "ci/image/dib_1bit_8x6.dib",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "palm-8x6-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2585926fb3aefc394fe171621ee53c2756f7e506ca6d537da9cb55beb3529ddf",
+      "size": 28,
+      "format": "palm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 bilevel Palm pixmap",
+      "path": "ci/image/palm_8x6.palm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "palm-24x24-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2ea775c3c429037da211d219a672a7df8e1ffc693231313a6d2f3e2c0c1ea3b5",
+      "size": 112,
+      "format": "palm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x24 bilevel Palm pixmap",
+      "path": "ci/image/palm_24x24.palm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "xwd-8bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "359049db732907ed2f16716698b19ff64ca853d5365aec0f0b8c7756483617a2",
+      "size": 3220,
+      "format": "xwd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 8-bit indexed XWD",
+      "path": "ci/image/xwd_8bit_8x6.xwd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "xwd-24bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "62f534967121413a4e5d2c4b65cdd7a356bc45f6cf9b6da0faf85bfabaf769c9",
+      "size": 244,
+      "format": "xwd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x6 24-bit direct XWD",
+      "path": "ci/image/xwd_24bit_8x6.xwd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-separation-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4ebbf108b5f7d38b4a8bb6fffd78beb175fadf40460211915e2c43c9ad2ac0db",
+      "size": 796,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: Separation colour space with a type 2 tint transform",
+      "path": "ci/pdf/image-separation.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-devicen-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "68f9e7c15f9b7f12c5b380b8d8475c6ffb4ad70871b4107c9492823dcb4a789f",
+      "size": 876,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DeviceN colour space with a 2-D sampled function",
+      "path": "ci/pdf/image-devicen.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "sixel-16x12-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c2544720c274dfe2f3c044dc883e727eb5ba409a1c9bb0857c9b648070178e5f",
+      "size": 250,
+      "format": "sixel",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 gradient SIXEL",
+      "path": "ci/image/sixel_16x12.sixel",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "sixel-64x48-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "82bafb925c5fecd81d9753e9a2828351a6ad42edc744490c798e259f3e67bc39",
+      "size": 308,
+      "format": "sixel",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 64x48 checkerboard SIXEL",
+      "path": "ci/image/sixel_64x48.sixel",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-type4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a4140f9b3fffbebf5334e76e0e058865c70b64d6ad321f8b52655b2340909f11",
+      "size": 845,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: Separation colour space with a type 4 tint transform",
+      "path": "ci/pdf/image-type4.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pcx-1bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e7adb0e436557a765d6a024ac433e6b0fcd2d30e8de940fb3aaecc4d8d6add0d",
+      "size": 934,
+      "format": "pcx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 bilevel PCX",
+      "path": "ci/image/pcx_1bit_24x16.pcx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "ras-1bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4869381aefe34b22a4deaa158910a2cb0e6a7e09c158b119621c20960047ae97",
+      "size": 96,
+      "format": "ras",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 bilevel Sun raster",
+      "path": "ci/image/ras_1bit_24x16.ras",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "ras-8bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b80403c4da0529f32f8fb77f29a1c456dd23627a6e59be24269afcffe252667a",
+      "size": 464,
+      "format": "ras",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 indexed Sun raster",
+      "path": "ci/image/ras_8bit_24x16.ras",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-2frame-native-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "56ee0c8c8e06b5090fb24b72b3f3aaa2bf0748463e61f33b3bfebfaedbb02e1f",
+      "size": 1042,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-frame native DICOM (first frame decoded)",
+      "path": "ci/image/dcm_2frame_native_24x16.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-2frame-jpeg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ac557b777f9a191f7608bd3b6c94403910fc9167181ad80af53f58759edb5c98",
+      "size": 1019,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-frame encapsulated JPEG DICOM (first frame decoded)",
+      "path": "ci/image/dcm_2frame_jpeg_24x16.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "txt-8bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6fa84c1a513ad545c02fd0ab5ebc8819124c2e47a8a96f2d7c6c02442539d673",
+      "size": 774,
+      "format": "imtxt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 5x4 srgb pixel enumeration (.imtxt)",
+      "path": "ci/image/txt_8bit_5x4.imtxt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "txt-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "0b0e1678398aef13ab34e111ce900bed3d8d8e1ffc94df18f5ca41127ae4948d",
+      "size": 659,
+      "format": "imtxt",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 5x4 gray pixel enumeration (.imtxt)",
+      "path": "ci/image/txt_gray_5x4.imtxt",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "exr-b44-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7332b30ae2cbc8ecf673e57a34c759c732da521d041ad6ea9f419d222c92181f",
+      "size": 1337,
+      "format": "exr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 B44-compressed EXR",
+      "path": "ci/image/exr_b44_24x16.exr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "exr-b44a-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3f4ae3a989de8c98891cefb61d88e272a16c0eeef55fc193ed1d8805f3653e89",
+      "size": 1073,
+      "format": "exr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 B44A-compressed EXR",
+      "path": "ci/image/exr_b44a_24x16.exr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "exr-pxr24-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f3359c956bc63b0f6b15b6e7a9edb02df3fa26a7f0eed8d758d84aa0aaab420e",
+      "size": 496,
+      "format": "exr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PXR24-compressed EXR",
+      "path": "ci/image/exr_pxr24_24x16.exr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "exr-piz-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f0d8c9da29ba27d87ee5dcded8408ce7c45d9dfe030bb2a230efe17f39ec2456",
+      "size": 1489,
+      "format": "exr",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PIZ-compressed EXR",
+      "path": "ci/image/exr_piz_24x16.exr",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-pred3-32f-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3f5102df3ef733176c1b276ceaf115b61252f5af8d118122c90d0066454d732d",
+      "size": 556,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: TIFF predictor 3, LZW, 32-bit float",
+      "path": "ci/image/tiff_pred3_lzw_32f.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-pred3-64f-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e22fec3466a6b09906f84bf86b49023d8e14e140542ace26dbad5dac1d666144",
+      "size": 712,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: TIFF predictor 3, LZW, 64-bit float",
+      "path": "ci/image/tiff_pred3_lzw_64f.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-pred3-be-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1e2f676768e7ebffcdf25cbd8b03538f66a13bf972640f3d9e91028c58e9cd33",
+      "size": 612,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: TIFF predictor 3, big-endian, 32-bit float",
+      "path": "ci/image/tiff_pred3_be_32f.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-pred3-half-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "18cf5cb3bdc4e02a3fca88114dd32d5317375fc18f40fab10ef0f160f7e65282",
+      "size": 520,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: TIFF predictor 3, LZW, half float",
+      "path": "ci/image/tiff_pred3_lzw_16f.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-12bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b1933a60e8ef19f1d550626685a0704d398f2d00e3301b08eab1ebe611fade58",
+      "size": 10496,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 12-bit RGB DPX",
+      "path": "ci/image/dpx_12bit_24x16.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dpx-12bit-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b481a2a89447ce3d4a0e580f2801b90ca93ba6751b2b4e99985e1f777457c6d6",
+      "size": 8960,
+      "format": "dpx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 12-bit grayscale DPX",
+      "path": "ci/image/dpx_12bit_gray_24x16.dpx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-cmyk-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8637af23a33102e40df8ca7e529c207a130052ab260c4670467b7870dd7018f5",
+      "size": 2014,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DeviceCMYK image XObject (four-component samples)",
+      "path": "ci/pdf/image-cmyk.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-group4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7db2f6762078974e20d88f466b4396b82f8971fbe2ee34ee4e515e7ac688db01",
+      "size": 2020,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: CCITTFaxDecode Group 4 image with array DecodeParms",
+      "path": "ci/pdf/image-group4.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-indexed-stream-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8860076a9de83efdc30676cda453c95c26409f145a04c962d4b86bf9213cffea",
+      "size": 2008,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: Indexed colour space whose lookup table is a stream",
+      "path": "ci/pdf/image-indexed-stream.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-alpha-smask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3b91e4df5c4aee95962d7d4b5a6df8b90a6f9aa5631c6345b0190705bbe06702",
+      "size": 2218,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image with an /SMask alpha channel",
+      "path": "ci/pdf/image-alpha-smask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-filter-hex-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a7d91cf99694c17e4bb91b1056b690e0cff4f082b0feccfc29fec41f69c029ad",
+      "size": 961,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image stream with ASCIIHexDecode",
+      "path": "ci/pdf/image-filter-hex.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-filter-lzw-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fcee9a103fce2823fc06a82982749cd41c575b9f5e6355700734e7a1a97f0b2d",
+      "size": 779,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image stream with LZWDecode",
+      "path": "ci/pdf/image-filter-lzw.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-filter-predictor-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "40cd8d42cd43d764dcc05baa0c7cebbe406763e7a338f8040709abec7c4c2b8a",
+      "size": 783,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image stream with FlateDecode and PNG predictor",
+      "path": "ci/pdf/image-filter-predictor.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-stencil-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6ebb36355cce4db39564d43bd3b6feb7050fcfabacc69663571ce760a31c0078",
+      "size": 647,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: 1-bit /ImageMask stencil",
+      "path": "ci/pdf/image-stencil.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-gray-decode-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "37d92570918811f939beddf363fb00a565b186d10ef7f8673b24f356ede110bf",
+      "size": 726,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DeviceGray image with an inverted /Decode array",
+      "path": "ci/pdf/image-gray-decode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "ico-png-entry-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "43c58f35ac530ed87df07186cb14681310162065d50f2724d39b1260fee9b1bd",
+      "size": 352,
+      "format": "ico",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x16 ICO whose entry is an embedded PNG",
+      "path": "ci/image/ico_png_entry_16x16.ico",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "bmp-alphabitfields-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "6d8e4e76fd1045e2fa66b5188eb57ee75f7ad02bea0b1d14dddebfea55600063",
+      "size": 1674,
+      "format": "bmp",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 BMP with BI_ALPHABITFIELDS",
+      "path": "ci/image/bmp_alphabitfields_24x16.bmp",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-page-scaled-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "af4c22c6447ba69be958ad849fbef00b68ce489b2c86b4b5c5e06703e77e1d1b",
+      "size": 2107,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page whose image XObject is scaled by the CTM",
+      "path": "ci/pdf/image-page-scaled.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-page-multi-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "5c0afd46921e810d10215f6caae44c1a192e0b665844c95ff96741560ff8e01e",
+      "size": 1237,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page with two overlapping image XObjects at different scales",
+      "path": "ci/pdf/image-page-multi.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-rotate90-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dca357d0dc253ec54e8b289e03ce8fd814fffa00aa637a478081077f289d28e2",
+      "size": 803,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page with /Rotate 90 and an image XObject",
+      "path": "ci/pdf/image-page-rotate90.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-rotate180-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "49ee6a9099c12d14058f691cadb1c5657c138bd460b59510dd4ef64d2a7b9692",
+      "size": 804,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page with /Rotate 180 and an image XObject",
+      "path": "ci/pdf/image-page-rotate180.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-rotate270-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "64689a0c3196a5813eb81141fdb7a6ca3985c704e771cb4092457892e1808e1d",
+      "size": 804,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page with /Rotate 270 and an image XObject",
+      "path": "ci/pdf/image-page-rotate270.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-decode-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1b9af2cab708e5d027f2edd95b96c32000963a824b9d5db1f060c351ce903cab",
+      "size": 525,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline gray image with an inline /D decode array",
+      "path": "ci/pdf/image-inline-decode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-ccitt-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2ef016fef5fa844034d92a8fb646dc0b3bc37fb3fe08cfad1fe547abd30be5c1",
+      "size": 520,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline CCITT Group 4 image with /DP parameters",
+      "path": "ci/pdf/image-inline-ccitt.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-stencil-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "12e566eb878eb805a17ccdc4be6def4fea75236670f9ea890f4ed3cce26aafc9",
+      "size": 477,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline /ImageMask stencil with a decode array",
+      "path": "ci/pdf/image-inline-stencil.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-filter-array-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "241271825e449013389c1278dafb7d20fb4b84c8c4e7b29e2279c69098d13163",
+      "size": 667,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image with an [/AHx /Fl] filter array",
+      "path": "ci/pdf/image-inline-filter-array.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-rle-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d36806b55d3b74c073ae5e840c54541c803fbd4e8a88f5049d1542e2cdb3df7c",
+      "size": 994,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with RLE compression",
+      "path": "ci/image/miff_rle_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-zip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7cbf5ec7dd670f70168e5ee94ebc83047986145d0aa13da508b4534923af1e48",
+      "size": 1179,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with Zip compression",
+      "path": "ci/image/miff_zip_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-pseudo-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "36530dce59081072138eb36096433310cacbb541c9378064f097be24cc6c2c09",
+      "size": 1303,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with a PseudoClass colormap",
+      "path": "ci/image/miff_pseudo_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-zip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "110f5dcf2fc7afc1acd4dbd9433d0dd085309de792b13220ed9a545da7870cfc",
+      "size": 374,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PSD with ZIP channel compression",
+      "path": "ci/image/psd_zip_24x16.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psb-zip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3af971be15eaf371d894bcc5be0c545b35b8e0df2a1b344f3cef6b1fe06966fe",
+      "size": 394,
+      "format": "psb",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PSB with ZIP channel compression",
+      "path": "ci/image/psb_zip_24x16.psb",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-indexed-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b932036b35bb67f62e058db2bdc77ba205662a5f7bfc807bd318bd32e52d7bee",
+      "size": 1032,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 indexed PSD (mode 2, 16-colour palette)",
+      "path": "ci/image/psd_indexed_24x16.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "psd-bitmap-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "5380cf458a8ee944e2f0df4106075568730ba2fb10469ece2817f97c4ca6ad59",
+      "size": 200,
+      "format": "psd",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 bitmap-mode PSD (color mode 0, 1-bit)",
+      "path": "ci/image/psd_bitmap_24x16.psd",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "viff-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "82fcce3ff22a0f187990c93c397b67297479bcd6ef444834fde549b02b925df4",
+      "size": 2176,
+      "format": "viff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 Khoros VIFF, three 8-bit bands",
+      "path": "ci/image/viff_rgb_24x16.viff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "viff-rgba-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a996d27580305accadd88581392817ddb1d229526d6be2663523ac5356794375",
+      "size": 2560,
+      "format": "viff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 Khoros VIFF with a fourth (alpha) band",
+      "path": "ci/image/viff_rgba_24x16.viff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "otb-bilevel-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bb6dae7125fa27dbe8b338387fccdaec191fcde57d32d89d15135f325ba92917",
+      "size": 20,
+      "format": "otb",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x8 bilevel OTB with the small (8-bit) header",
+      "path": "ci/image/otb_bilevel_16x8.otb",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "otb-bilevel-large-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "56f7e1c3d3db1c83c0565762c1cc7ec18d540e4d7939a4e0c9f2f32f30f9457f",
+      "size": 386,
+      "format": "otb",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 300x10 bilevel OTB with the large (16-bit) header",
+      "path": "ci/image/otb_bilevel_300x10.otb",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "mat-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2d8586d24cb5f65c38022df58a2674258b7049ac752c1cecc473b7c316e2df2d",
+      "size": 1344,
+      "format": "mat",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MATLAB v5 matrix with three uint8 planes",
+      "path": "ci/image/mat_rgb_24x16.mat",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "mat-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ece5e4bce9890086f7da2a3d42344b9dc43f58ab5482b0724666e8c5fb7a8742",
+      "size": 568,
+      "format": "mat",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 grayscale MATLAB v5 matrix",
+      "path": "ci/image/mat_gray_24x16.mat",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "mat-compressed-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3f7ccda9c801dcdf81267c1d56513c98a26d53678e5bb82fc608b61cac7d1cee",
+      "size": 232,
+      "format": "mat",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: MATLAB v5 miCOMPRESSED matrix",
+      "path": "ci/image/mat_compressed_24x16.mat",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-rotate-scale-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "03898c9a8c545b367e5b5cd2f78a7a7c88b599654c8c0dc757a012794ffaf31a",
+      "size": 1925,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: rotated and scaled image XObject",
+      "path": "ci/pdf/image-rotate-scale.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-negate-jpeg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b06be575fb504a4040ed8f165e64273330625c530584b69d98b31b592b5d9a6e",
+      "size": 2643,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: negated DCT image",
+      "path": "ci/pdf/image-negate-jpeg.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-alpha-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fb99051dc599a83ed93f3236b08fdb6ea01c32bc91bab2e50d5dd65136ffb77d",
+      "size": 2238,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image with an /SMask plus a /Mask colour key",
+      "path": "ci/pdf/image-alpha-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-indexed4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3790902f56d4539da6f47a104c55b4f011e95e039b09083e557b5e002b79eff7",
+      "size": 754,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: 4-bit indexed image with a four-entry palette",
+      "path": "ci/pdf/image-indexed4.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-smask-decode-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b1bfc540dbe71a8307a86a1c0fc90951ba7ff96c731a9e7dcc445f8f92b2f027",
+      "size": 1031,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: /SMask carrying an inverted /Decode array",
+      "path": "ci/pdf/image-smask-decode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-flip-h-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dd2679f687408d60dc906c66a937ac09330826eff5b7ed867cf40aa2daef45a3",
+      "size": 794,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: horizontally mirrored image CTM",
+      "path": "ci/pdf/image-flip-h.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-flip-v-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "23545ce209bf55abccb2f0bf316b250cfca05f11b8935b0cee73c572c391fb65",
+      "size": 794,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: vertically mirrored image CTM",
+      "path": "ci/pdf/image-flip-v.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-smask-1bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2f9888bfe90c24a9a24cc0a7c3583c00364220de21c3589f88163db5ab3f9fed",
+      "size": 1228,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image with a 1-bit /SMask",
+      "path": "ci/pdf/image-smask-1bit.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-smask-4bit-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ff34a4be5200b5941c6d7d5bf090e6402788454fd3182c71cd8a39791d365ff6",
+      "size": 1276,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image with a 4-bit /SMask",
+      "path": "ci/pdf/image-smask-4bit.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dct-smask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ef9b068725332259fe8eedcf3f1eb495f1c46c482891e945555ac42ae12d6515",
+      "size": 1381,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DCT image composited with an 8-bit /SMask",
+      "path": "ci/pdf/image-dct-smask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dct-flip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "63b40f07a0fa8576c7ff29e2f197dd012c6ec82d57f0344c016c6feef2d301a5",
+      "size": 1010,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DCT image drawn through a mirrored CTM",
+      "path": "ci/pdf/image-dct-flip.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-bigtiff-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ea177a8e9e1419783001491db554fd9effa5fc0e565e8495e2a5aa118049691e",
+      "size": 1552,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: BigTIFF (43) with 64-bit offsets",
+      "path": "ci/image/bigtiff_rgb_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-lzma-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ed1dd614d4427c12f85da9e81810ab130ac7054d89d62a7817ade26f135efd6c",
+      "size": 718,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with LZMA (xz) compression and half-float samples",
+      "path": "ci/image/miff_lzma_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-float-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ba0d7d2ca4fcb211dd162cf88f11bfb9908aae0c82579e7e7c216fd2e407e130",
+      "size": 2826,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with plain half-float samples",
+      "path": "ci/image/miff_float_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-indexed-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "23584c8d2b685de101c6c7bfc21617a163a48c2253cbccbc0b40da8688e5598a",
+      "size": 633,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image with an inline /Indexed colour space",
+      "path": "ci/pdf/image-inline-indexed.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-ycbcr-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e8c813cd3531a2d78dd4da1764966bf2cdfb0f836355159664673172198f2917",
+      "size": 1428,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 TIFF with photometric YCbCr",
+      "path": "ci/image/tiff_ycbcr_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-u32-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1492c09d5fa90f41bcd51792859dd8e7667a994852b5f25e289e52023e0a295a",
+      "size": 4872,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 TIFF with 32-bit unsigned integer samples",
+      "path": "ci/image/tiff_u32_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pam-cmyk-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1c60e3d974242334d9dd5888aa1daee3c9538f09e56a4f0eea79c2bde931e092",
+      "size": 3136,
+      "format": "pam",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PAM with a CMYK tuple type",
+      "path": "ci/image/pam_cmyk_24x16.pam",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-orient3-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2a3685418321f3a632ef5329109a003ae2ae9da0f07fead16adf3185ae0ec99d",
+      "size": 2568,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 TIFF with orientation 3 (normalised to upright)",
+      "path": "ci/image/tiff_orient3_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-orient6-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f260baad3e9c31d2058ad1fb8070c52de10af28da70c90ae516feb01b902a648",
+      "size": 2568,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 TIFF with orientation 6 (normalised to upright)",
+      "path": "ci/image/tiff_orient6_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "jpeg-411-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ade84901a3da2930b2aa4b7bbe3ac67faf636a603375850aeb6653a56ffc982b",
+      "size": 329,
+      "format": "jpg",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16x12 JPEG with 4:1:1 chroma sampling",
+      "path": "ci/image/jpeg_411_16x12.jpg",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "tiff-multipage-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ec7ceb7de8107307d967f1b0419d8c620708a711ff81c5cfbfadf1fcca478453",
+      "size": 5152,
+      "format": "tiff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-page 24x16 TIFF",
+      "path": "ci/image/tiff_multipage_24x16.tif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "gif-frames-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "7702b3475f3ff248d7c6c371f3625c3fbb97b44d7baeffbb90cadfa51f67ae21",
+      "size": 150,
+      "format": "gif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: three-frame 16x12 GIF animation",
+      "path": "ci/image/gif_frames_16x12.gif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-multiframe-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ac557b777f9a191f7608bd3b6c94403910fc9167181ad80af53f58759edb5c98",
+      "size": 1019,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-frame encapsulated JPEG DICOM",
+      "path": "ci/image/dcm_2frame_jpeg_24x16.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "dcm-offsets-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e4353c689a42bb6fc1d7baaca06a4614ee7afb80112289e6dc7eda9222f3b6f1",
+      "size": 1027,
+      "format": "dcm",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-frame DICOM with a filled basic offset table",
+      "path": "ci/image/dcm_offsets_2frame_24x16.dcm",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "36e57946939def094db9682371cc578311521aa2f6f17f7d0b30dc9ce64c14b8",
+      "size": 879,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline image with a /Mask colour key",
+      "path": "ci/pdf/image-inline-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-inline-im-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "cbd5ae12e62df88d6ffa0ebb811dcaed4f6ddc5fee4b4116aa828eb6e2265edf",
+      "size": 502,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: inline ImageMask tinted with the fill colour",
+      "path": "ci/pdf/image-inline-im-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "png-rgb16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "a2fd986cb1a713a4f0f1c7e609a62c3c762a8809633031cf47cff67538b4afce",
+      "size": 2297,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 16-bit RGB PNG (PDF writer embedding)",
+      "path": "ci/image/png_rgb16_24x16.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "png-gray4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "dce4ec9a1eca44172471f774ad03026162f2f245cb913501fe3d8397c78c2558",
+      "size": 299,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 4-bit grayscale PNG (PDF writer embedding)",
+      "path": "ci/image/png_gray4_24x16.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "png-gray-alpha-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8f95b24807afc43f66477b08eca66e061e08220f9d7c0a38747a18f92284da5b",
+      "size": 265,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 8-bit gray+alpha PNG",
+      "path": "ci/image/png_gray_alpha_24x16.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "png-interlaced-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "25ae98bfba4f7dbdd0a3da789508fb2336daeec6f4f6e4bd63338253de10355f",
+      "size": 1274,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 Adam7 interlaced RGB PNG",
+      "path": "ci/image/png_interlaced_24x16.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "png-interlaced-gray4-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "3d0cb2785800934ae1f18930ac9c156e0029588c0501b7dcc680880d986db18a",
+      "size": 328,
+      "format": "png",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 Adam7 interlaced 4-bit grayscale PNG",
+      "path": "ci/image/png_interlaced_gray4_24x16.png",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "pdf-jpx-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "87b54c1e25329084eeb07565a7d1f4b62d821a4d859ca092260dac168060a2e1",
+      "size": 6689,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: JPXDecode (JPEG 2000) image XObject in a filter array",
+      "path": "ci/pdf/image-jpx.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dct-decode-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "09b9a8ba8d175877fb30c4d434c97d1d076255f9378d4f4468af6bb6b194108f",
+      "size": 1840,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DCTDecode image with an inverting /Decode array",
+      "path": "ci/pdf/image-dct-decode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fits-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bfffbd8afd74de7407b5902b6ae22c815e2c60114d5e661d05563ff62534d1b5",
+      "size": 5760,
+      "format": "fits",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 FITS with NAXIS3=3 RGB planes",
+      "path": "ci/image/fits_rgb_24x16.fits",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-cmyk-jpeg-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "8b5c70fbb455410a7dafd2e7c80cebec369b453b787ef63837519e9dee44a4c6",
+      "size": 9837,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf writer: four-component CMYK JPEG embedded as DeviceCMYK",
+      "path": "ci/pdf/image-cmyk-jpeg.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "pdf"
+        ]
+      }
+    },
+    {
+      "id": "pdf-gray16-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4688fb140c16897364b4ab7d16bc16a4855e831e46c564ee2a6af9526bc5d8be",
+      "size": 699,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: 16-bit DeviceGray image with a /Mask colour key",
+      "path": "ci/pdf/image-gray16-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-indexed4-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "85af9ad01c5f328802fcde20380ca852668e30324785265d5c1d8b7948b7161b",
+      "size": 749,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: 4-bit /Indexed image with a base-space /Mask key",
+      "path": "ci/pdf/image-indexed4-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dct-smask-mask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "5eaa19199b6cabb1bdfa225564dbf182b1b4cd37b731d654b28e6d98eec5479d",
+      "size": 1052,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: DCTDecode (JPEG) soft mask over an RGB image",
+      "path": "ci/pdf/image-dct-smask-mask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "farbfeld-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "09c4a9ef8a29dcaab7c7f0226912ce30055e6746f8ab5a18b400c53b1812b0c8",
+      "size": 3088,
+      "format": "ff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 farbfeld (16-bit RGBA)",
+      "path": "ci/image/farbfeld_rgba16_24x16.ff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "ff"
+        ]
+      }
+    },
+    {
+      "id": "dcx-2page-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "75fb3ca55d4a882080c82ad624b57cf777e8c431b55e0e104e224aed6dccfbb4",
+      "size": 4404,
+      "format": "dcx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: two-page DCX (PCX container)",
+      "path": "ci/image/dcx_2page_8x4.dcx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "apng-3frame-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "57ff8723e2b3c354e18f99f50b196e1297456e187eaa8809b28de019b6a74d0f",
+      "size": 311,
+      "format": "apng",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: three-frame APNG (red, green, blue)",
+      "path": "ci/image/apng_3frame_16x8.apng",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "aai-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "1d7abb3b27e2328398660f926a461e4bccb6359cb16f7aa14ffa05bf0ce7f9cd",
+      "size": 1544,
+      "format": "aai",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 AAI (Dune image)",
+      "path": "ci/image/aai_rgb_24x16.aai",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png",
+          "aai"
+        ]
+      }
+    },
+    {
+      "id": "pdf-jpx-decode-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f2f7d5e849eb6f1e2a0783d045042ee94f87efaa4566c9c56430ceb9fa58d56d",
+      "size": 5366,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: JPXDecode image with an inverting /Decode array",
+      "path": "ci/pdf/image-jpx-decode.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-jpx-smask-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "bba93591593ab1d49e4f86544b688901e9ed9f8b4abd787b1596cfa910f9a5bc",
+      "size": 1279,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: JPXDecode image with a DCT soft mask",
+      "path": "ci/pdf/image-jpx-smask.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "miff-bzip-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "9dbd1474cc42a44dee9ec562ca970cd2c086054ec128c8ad960b420baaf6d5c3",
+      "size": 1188,
+      "format": "miff",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 MIFF with BZip compression",
+      "path": "ci/image/miff_bzip_24x16.miff",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "wpg-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "08103772809f29bff182e1e44c9b5b9d4f8a7edd312b4f6d2b75ac5ae95323fb",
+      "size": 1233,
+      "format": "wpg",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 WPG (WordPerfect Graphics) bitmap",
+      "path": "ci/image/wpg_rgb_24x16.wpg",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-shading-axial-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "124f44be02c9192e5a20a97685b38f92a011b2bfc3adf23667d83bfca1202357",
+      "size": 659,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: axial /ShadingType 2 gradient painted with sh",
+      "path": "ci/pdf/shading-axial.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-shading-radial-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c189ace68369d741eb1af18d76854c3a151f12ba1b3ae420cd347eb8e90e0221",
+      "size": 662,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: radial /ShadingType 3 gradient painted with sh",
+      "path": "ci/pdf/shading-radial.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-fill-rect-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b66584707b48993ff6e189f99611eaf6bf6b2fd3b8b477b9e2cecca7a788c12a",
+      "size": 434,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: solid rectangle path fill",
+      "path": "ci/pdf/fill-rect.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-fill-two-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d184358c66f3dd1fa781b169647c3c7c26cee562f6e0bd06072b56f777ae444b",
+      "size": 455,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: two rectangle path fills",
+      "path": "ci/pdf/fill-two.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-fill-triangle-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ac6ebb277e83096b4d9e5c3e486b1b397171aa4f1b9d72a4799c78695caa18ed",
+      "size": 441,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: solid triangle path fill (no antialiasing)",
+      "path": "ci/pdf/fill-triangle.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-fill-evenodd-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "19add19ef097c2bd273687a99c173be21f71cfa6b36bf57c837c7d11478a86a4",
+      "size": 444,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: even-odd triangle path fill (no antialiasing)",
+      "path": "ci/pdf/fill-evenodd.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-stroke-rect-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "02051b32d9bf0bfd6c85e2ffe1b44bfc84584869eec8d975437fc4b480723038",
+      "size": 438,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: stroked rectangle path (no antialiasing)",
+      "path": "ci/pdf/stroke-rect.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-stroke-thick-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fd475c272fec0ceeb0d3e6a03dde6afde845d818f21ebbac4733d05bff33c8bd",
+      "size": 440,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: thick stroked rectangle path (no antialiasing)",
+      "path": "ci/pdf/stroke-thick.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-clip-fill-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ce528f18971f239f1221018ebaa315fff0935e26c820c81ff9ce8a35ac7ce7ae",
+      "size": 450,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: clipped solid fill",
+      "path": "ci/pdf/clip-fill.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-clip-nested-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ec173c2c5f3aeaf871ff12f7c112b6b3481520099b97470220580c7c51508706",
+      "size": 450,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: nested clip rectangles",
+      "path": "ci/pdf/clip-nested.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-clip-image-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "c96ed48b29b98f11bc9742c840831c379684a82036c433ed237bb53e85052d9a",
+      "size": 698,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: image cropped by a re W n clip",
+      "path": "ci/pdf/clip-image.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-cropbox-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "e87d2caf7abba2f72c30cc993d0b05d4cb4cf38aabe2b919ad95efd35ba83d85",
+      "size": 703,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: page /CropBox clips the image over the MediaBox",
+      "path": "ci/pdf/cropbox.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dash-line-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ffbf02466246484815443c0d8960608ee3ee948428e6cc72aa2b67e5b8205302",
+      "size": 449,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: dashed straight stroke",
+      "path": "ci/pdf/dash-line.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-dash-rect-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f69ab57a7b8b95b61f9d374da4903e5acf75ab2d0a5b1edac6f08869462bef1d",
+      "size": 448,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: dashed rectangle stroke",
+      "path": "ci/pdf/dash-rect.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-bezier-circle-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fb1bbb6a26186ab3bfbd08a7ee186432d8b6cc220630412b87858f4b06a3301f",
+      "size": 584,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: filled circle from four cubics",
+      "path": "ci/pdf/bezier-circle.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-bezier-vy-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ac595cc6aa1898d382c0feebc362f1916f60931d9ca644d31578c3874418e908",
+      "size": 453,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: filled curve using v and y operators",
+      "path": "ci/pdf/bezier-vy.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "xv-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "315d6f7ec7b797aaa341a876521ea6d16ed690b0f932d5838567c813bf3d6a1f",
+      "size": 2176,
+      "format": "xv",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 Xv thumbnail (planar RGB)",
+      "path": "ci/image/xv_rgb_24x16.xv",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pgx-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "70fda68726bbde3781419572d0f0164b4e1c314b3e2a35d3f1d6b0a401441a2b",
+      "size": 785,
+      "format": "pgx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8-bit PGX",
+      "path": "ci/image/pgx_gray_24x16.pgx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pgx-gray16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "70fda68726bbde3781419572d0f0164b4e1c314b3e2a35d3f1d6b0a401441a2b",
+      "size": 785,
+      "format": "pgx",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 16-bit PGX",
+      "path": "ci/image/pgx_gray16_24x16.pgx",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "vips-gray-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "ecf10b6b712165ab43bd2167c37eb2dad1ef6332774467492545bdabfdde0f03",
+      "size": 448,
+      "format": "vips",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 VIPS native (uchar, uncompressed)",
+      "path": "ci/image/vips_gray_24x16.vips",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "sf3-rgb16-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "2bff7a7724963174456d5efbe1f26497ed86a73813294e4b709a67be652c90a9",
+      "size": 2334,
+      "format": "sf3",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 SF3 image (RGB, uint16)",
+      "path": "ci/image/sf3_rgb16_24x16.sf3",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "art-mono-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "488f583c0ec71ddfe6d2dd1f1b889842b505b5152b81e5e135fc13b26aea7a1b",
+      "size": 72,
+      "format": "art",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 1-bit ART (PFS: 1st Publisher)",
+      "path": "ci/image/art_mono_24x16.art",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pict-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "f2a086d4e4300b87b7f7e476ce823effe75c41514754413c2faf4e8b92166fde",
+      "size": 1696,
+      "format": "pict",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 PICT (planar RGB, PackBits rows)",
+      "path": "ci/image/pict_rgb_24x16.pict",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pict-rgb-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "163a3895cdb6080aaa6ee7fded33b44ae8dcec3f0ebe77c8e45aa93c3e46f2c3",
+      "size": 802,
+      "format": "pict",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 32x24 PICT (planar RGB, PackBits rows)",
+      "path": "ci/image/pict_rgb_32x24.pict",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fl32-rgb-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "d74a1f0e97e85c7ef4bcf6b18449a1cef0ea489e3bc53787dfd7414d75eec286",
+      "size": 4624,
+      "format": "fl32",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 24x16 FL32 float RGB",
+      "path": "ci/image/fl32_rgb_24x16.fl32",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "fl32-rgb-02",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "444e1aaa22e2ae2bcb5f3a0af6a7bf5ca0a0157e14005b450ea9646d61aca65e",
+      "size": 400,
+      "format": "fl32",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "image provider: 8x4 FL32 solid red",
+      "path": "ci/image/fl32_rgb_8x4.fl32",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-type3-glyph-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "971b32ec2ad18b1109e9c542168616ce4ad0a212e91c8ac2db994a462e6508e8",
+      "size": 862,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: Type3 glyph painted as a filled square",
+      "path": "ci/pdf/type3-glyph.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-type3-two-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "4d2fef9370724d435a105807c278a2c9387e972623ace83e2c1e292b85ab9343",
+      "size": 1018,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: two Type3 glyphs (fill and stroke)",
+      "path": "ci/pdf/type3-two.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "pdf-ttf-text-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b799f10e341fb38cd7fde4a3fccb1c9b08e62324af4d5ff302db39410593ac13",
+      "size": 38172,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: embedded TrueType text rendered from glyph outlines",
+      "path": "ci/pdf/ttf-text.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
     }
   ]
 }
