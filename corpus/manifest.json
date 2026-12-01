@@ -6362,6 +6362,26 @@
           "png"
         ]
       }
+    },
+    {
+      "id": "pdf-cff-text-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "49f7e1694b4537eca35aa45a2ef28108fb6a6edd10836b17c56a1765c46795aa",
+      "size": 5972,
+      "format": "pdf",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "pdf reader: embedded bare CFF (Type1C) text rendered via the Type2 charstring interpreter",
+      "path": "ci/pdf/cff-text.pdf",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
     }
   ]
 }
