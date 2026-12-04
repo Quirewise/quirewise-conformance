@@ -6382,6 +6382,66 @@
           "png"
         ]
       }
+    },
+    {
+      "id": "avif-plain-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "39f81adfd88e46d8e40bec65d2068616ff0b0a32fb462d03723402c218469460",
+      "size": 858,
+      "format": "avif",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "AVIF reader: 32x24 libaom still image decoded by the in-tree AV1 decoder",
+      "path": "ci/image/avif_plain_32x24.avif",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "heic-intra-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "fc0cf6f155a8e74ac3ea044d788d43a27203a082aac743ceb550d3630abf3837",
+      "size": 561,
+      "format": "heic",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "HEIC reader: 32x24 HEVC intra image decoded by the in-tree HEVC decoder",
+      "path": "ci/image/heic_intra_32x24.heic",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
+    },
+    {
+      "id": "jxl-lossless-01",
+      "url": "",
+      "license": "CC0-1.0",
+      "sha256": "b1bf2e31ad57be4316e6a29a9efe9339c4ad84441821a6444a38e11f994696a7",
+      "size": 805,
+      "format": "jxl",
+      "category": "ci",
+      "pii": false,
+      "redistribution": "redistributable",
+      "acquired_from": "synthetic",
+      "notes": "JXL reader: 32x24 lossless modular image decoded by the in-tree JPEG XL decoder",
+      "path": "ci/image/jxl_lossless_32x24.jxl",
+      "expect": {
+        "read_ok": true,
+        "convert_targets": [
+          "png"
+        ]
+      }
     }
   ]
 }

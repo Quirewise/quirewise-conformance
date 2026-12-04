@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.21)
-project(QuirewiseConformance VERSION 0.8.0 NONE)
+project(QuirewiseConformance VERSION 0.9.0 NONE)
 
 include(CTest)
 
